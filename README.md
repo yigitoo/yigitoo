@@ -1,6 +1,6 @@
 <img src="assets/yigito/banner.svg" width="100%" alt="yigito">
 
-I'm **Yiğit Gümüş**. I run **yigito**, a product, brand and software studio in Istanbul, and I study economics at Yıldız Technical University.
+I'm **Yiğit Gümüş**. I build products in Istanbul and study economics at Yıldız Technical University.
 
 I like small teams and short distances: the day we talk about an idea is the day we start building it. Most of my time goes into backends, infrastructure and Android.
 
