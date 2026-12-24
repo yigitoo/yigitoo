@@ -21,15 +21,31 @@ I like small teams and short distances: the day we talk about an idea is the day
 
 ### Open source
 
-- [**ui-taste**](https://github.com/yigitoo/ui-taste) gives a coding agent design-engineer taste across 13 React UI and motion libraries.
-- [**claude-jarvis**](https://github.com/yigitoo/claude-jarvis) runs a whole product team from one agent skill.
-- [**surgical-assistant-robot**](https://github.com/yigitoo/surgical-assistant-robot) was developed with Özyeğin University and Asst. Prof. Özkan Bebek.
-- [**atay**](https://github.com/yigitoo/atay) is a web-based disaster management system.
+<p>
+  <a href="https://github.com/yigitoo/ui-taste"><img src="assets/yigito/oss-ui-taste.svg" width="49%" alt="ui-taste: gives a coding agent design-engineer taste across 13 React UI and motion libraries"></a>
+  <a href="https://github.com/yigitoo/claude-jarvis"><img src="assets/yigito/oss-jarvis.svg" width="49%" alt="claude-jarvis: runs a whole product team from one agent skill"></a>
+  <a href="https://github.com/yigitoo/surgical-assistant-robot"><img src="assets/yigito/oss-robot.svg" width="49%" alt="surgical-assistant-robot: developed with Özyeğin University and Asst. Prof. Özkan Bebek"></a>
+  <a href="https://github.com/yigitoo/atay"><img src="assets/yigito/oss-atay.svg" width="49%" alt="atay: web-based disaster management system"></a>
+</p>
 
 ### Tools
 
-Go, Python, TypeScript, Kotlin, C++. PostgreSQL, Docker. Next.js, React, Jetpack Compose, GSAP.
+<img src="assets/yigito/tools.svg" width="100%" alt="Go, Python, TypeScript, Kotlin, C++, PostgreSQL, Docker, Next.js, React, Jetpack Compose, GSAP">
+
+### Now playing
+
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=1htv4ev9rz8ll0n9lpb29jqoo&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false" alt="What I am listening to on Spotify">
+  </a>
+</p>
 
 ### Say hi
 
-[LinkedIn](https://www.linkedin.com/in/-yigitgumus/) · [X](https://x.com/yigitgumus_) · [yigitgumus.tr](https://yigitgumus.tr)
+<p>
+  <a href="https://yigitgumus.tr"><img src="assets/yigito/btn-site.svg" height="44" alt="yigitgumus.tr"></a>
+  <a href="https://www.linkedin.com/in/-yigitgumus/"><img src="assets/yigito/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
+  <a href="https://x.com/yigitgumus_"><img src="assets/yigito/btn-x.svg" height="44" alt="X: @yigitgumus_"></a>
+</p>
+
+<a href="https://yigitgumus.tr"><img src="assets/yigito/closing.svg" width="100%" alt="Got an idea? Let's start building today."></a>
