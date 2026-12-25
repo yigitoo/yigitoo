@@ -43,9 +43,9 @@ I like small teams and short distances: the day we talk about an idea is the day
 ### Say hi
 
 <p>
-  <a href="https://yigito.com"><img src="assets/yigito/btn-site.svg" height="44" alt="yigitgumus.tr"></a>
+  <a href="https://yigito.com"><img src="assets/yigito/btn-site.svg" height="44" alt="yigito.com"></a>
   <a href="https://www.linkedin.com/in/-yigitgumus/"><img src="assets/yigito/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
   <a href="https://x.com/yigito_dev"><img src="assets/yigito/btn-x.svg" height="44" alt="X: @yigito_dev"></a>
 </p>
 
-<a href="https://yigitgumus.tr"><img src="assets/yigito/closing.svg" width="100%" alt="Got an idea? Let's start building today."></a>
+<a href="https://yigito.com"><img src="assets/yigito/closing.svg" width="100%" alt="Got an idea? Let's start building today."></a>
